@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Monica Ibrahim — Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav__logo">MI</div>
+    <ul class="nav__links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav__hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero__bg-text" aria-hidden="true">MONICA</div>
+    <div class="hero__content">
+      <p class="hero__tag reveal">Business Student · Mentor · Leader</p>
+      <h1 class="hero__name reveal delay-1">Monica<br /><em>Ibrahim</em></h1>
+      <p class="hero__sub reveal delay-2">
+        Rutgers University · Jersey City, NJ<br />
+        Bilingual in English &amp; Arabic · Expected Graduation May 2028
+      </p>
+      <div class="hero__cta reveal delay-3">
+        <a href="#experience" class="btn btn--primary">View My Work</a>
+        <a href="#contact" class="btn btn--outline">Get in Touch</a>
+      </div>
+    </div>
+    <div class="hero__scroll-indicator" aria-hidden="true">
+      <span>scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about__grid">
+        <div class="about__left">
+          <span class="section-label">01 / About</span>
+          <h2 class="section-title reveal">Driven by<br /><em>people &amp; purpose.</em></h2>
+        </div>
+        <div class="about__right reveal delay-1">
+          <p class="about__bio">
+            I'm a motivated business student at Rutgers University with a 3.5 GPA and a passion for leadership, financial management, and meaningful human connection. My path has been shaped by years of caregiving, mentoring youth, and volunteering at a domestic violence safe house.
+          </p>
+          <p class="about__bio">
+            Whether I'm coordinating services for families in crisis or guiding a middle schooler through their first college-prep workshop, I bring the same energy: listen deeply, act deliberately, and leave things better than I found them.
+          </p>
+          <div class="about__stats">
+            <div class="stat">
+              <span class="stat__num">3.5</span>
+              <span class="stat__label">GPA</span>
+            </div>
+            <div class="stat">
+              <span class="stat__num">4+</span>
+              <span class="stat__label">Years Volunteering</span>
+            </div>
+            <div class="stat">
+              <span class="stat__num">10+</span>
+              <span class="stat__label">Classes Mentored</span>
+            </div>
+            <div class="stat">
+              <span class="stat__num">2</span>
+              <span class="stat__label">Languages</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE / PROJECTS -->
+  <section class="experience section" id="experience">
+    <div class="container">
+      <span class="section-label">02 / Experience</span>
+      <h2 class="section-title reveal">Where I've<br /><em>made an impact.</em></h2>
+
+      <div class="exp-grid">
+
+        <article class="exp-card reveal">
+          <div class="exp-card__header">
+            <span class="exp-card__type">Work</span>
+            <span class="exp-card__date">Sept 2024 – Present</span>
+          </div>
+          <h3 class="exp-card__title">Supervisor Assistant</h3>
+          <p class="exp-card__org">Rutgers Business School IDEA Office · Newark, NJ</p>
+          <p class="exp-card__desc">Prepare workshops and events for incoming college freshmen and junior high school students enrolled in summer pre-college business courses. Build connections with collaborators inside and outside the Rutgers Business network.</p>
+        </article>
+
+        <article class="exp-card reveal delay-1">
+          <div class="exp-card__header">
+            <span class="exp-card__type">Mentorship</span>
+            <span class="exp-card__date">Jan 2023 – Present</span>
+          </div>
+          <h3 class="exp-card__title">Mentor</h3>
+          <p class="exp-card__org">NJCU Pre-College Program · Jersey City, NJ</p>
+          <p class="exp-card__desc">Guide 7 middle school classes and 3 high school classes in college readiness. Lead weekly workshops on study skills, time management, and personal growth while serving as a role model for motivation and self-confidence.</p>
+        </article>
+
+        <article class="exp-card reveal delay-2">
+          <div class="exp-card__header">
+            <span class="exp-card__type">Volunteer</span>
+            <span class="exp-card__date">May 2022 – Present</span>
+          </div>
+          <h3 class="exp-card__title">Volunteer</h3>
+          <p class="exp-card__org">New Haven Safe House · Jersey City, NJ</p>
+          <p class="exp-card__desc">Provide emotional support to youth and families in crisis. Assist with intake procedures, coordinate housing and counseling services for domestic violence survivors, and facilitate group healing discussions.</p>
+        </article>
+
+        <article class="exp-card reveal">
+          <div class="exp-card__header">
+            <span class="exp-card__type">Work</span>
+            <span class="exp-card__date">Mar 2020 – Dec 2021</span>
+          </div>
+          <h3 class="exp-card__title">Dispatcher / Assistant Manager</h3>
+          <p class="exp-card__org">City Taxi &amp; Limousine · Jersey City, NJ</p>
+          <p class="exp-card__desc">Managed scheduling and transportation coordination for a diverse clientele. Handled conflict resolution, addressed customer complaints, and ensured seamless driver-customer communication.</p>
+        </article>
+
+        <article class="exp-card reveal delay-1">
+          <div class="exp-card__header">
+            <span class="exp-card__type">Fellowship</span>
+            <span class="exp-card__date">Jan 2026 – Present</span>
+          </div>
+          <h3 class="exp-card__title">Braven Accelerator Fellow</h3>
+          <p class="exp-card__org">Braven · Newark, NJ</p>
+          <p class="exp-card__desc">Completing a 14-week leadership and professional development course. Designed a career roadmap through self-assessment, role investigation, and strategic planning using Braven's 7-step process.</p>
+        </article>
+
+        <article class="exp-card reveal delay-2">
+          <div class="exp-card__header">
+            <span class="exp-card__type">Org</span>
+            <span class="exp-card__date">Sept 2025 – Present</span>
+          </div>
+          <h3 class="exp-card__title">NABA Member</h3>
+          <p class="exp-card__org">National Association of Black Accountants · Newark, NJ</p>
+          <p class="exp-card__desc">Engage in professional development workshops in accounting, finance, and career readiness. Network with peers and industry professionals to explore opportunities in business and finance.</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <span class="section-label">03 / Skills</span>
+      <h2 class="section-title reveal">What I<br /><em>bring to the table.</em></h2>
+
+      <div class="skills-grid">
+        <div class="skill-pill reveal"><span class="skill-icon">💬</span>Effective Communication</div>
+        <div class="skill-pill reveal delay-1"><span class="skill-icon">⚖️</span>Conflict Resolution</div>
+        <div class="skill-pill reveal delay-2"><span class="skill-icon">🌐</span>Bilingual: English &amp; Arabic</div>
+        <div class="skill-pill reveal"><span class="skill-icon">🚀</span>Leadership &amp; Adaptability</div>
+        <div class="skill-pill reveal delay-1"><span class="skill-icon">🤝</span>Team Collaboration</div>
+        <div class="skill-pill reveal delay-2"><span class="skill-icon">🗓️</span>Event &amp; Workshop Planning</div>
+        <div class="skill-pill reveal"><span class="skill-icon">💡</span>Problem Solving</div>
+        <div class="skill-pill reveal delay-1"><span class="skill-icon">❤️</span>Empathy &amp; Active Listening</div>
+        <div class="skill-pill reveal delay-2"><span class="skill-icon">📋</span>Organizational Skills</div>
+        <div class="skill-pill reveal"><span class="skill-icon">🏃</span>Financial Literacy (NABA)</div>
+      </div>
+
+      <div class="activities reveal delay-2">
+        <h3 class="activities__title">Beyond the desk</h3>
+        <div class="activities__list">
+          <span>Track &amp; Field</span>
+          <span>Basketball</span>
+          <span>Dance</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <span class="section-label">04 / Contact</span>
+      <h2 class="section-title reveal">Let's<br /><em>connect.</em></h2>
+      <p class="contact__sub reveal delay-1">Open to internships, collaborations, and conversations about leadership, business, and community.</p>
+
+      <div class="contact__cards reveal delay-2">
+        <a href="mailto:Ibrahimonica3@gmail.com" class="contact-card">
+          <div class="contact-card__icon">✉</div>
+          <div class="contact-card__label">Email</div>
+          <div class="contact-card__value">Ibrahimonica3@gmail.com</div>
+        </a>
+        <a href="tel:5512600452" class="contact-card">
+          <div class="contact-card__icon">☎</div>
+          <div class="contact-card__label">Phone</div>
+          <div class="contact-card__value">551-260-0452</div>
+        </a>
+        <div class="contact-card">
+          <div class="contact-card__icon">📍</div>
+          <div class="contact-card__label">Location</div>
+          <div class="contact-card__value">Jersey City, NJ 07304</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>© 2026 Monica Ibrahim · Built with purpose.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
